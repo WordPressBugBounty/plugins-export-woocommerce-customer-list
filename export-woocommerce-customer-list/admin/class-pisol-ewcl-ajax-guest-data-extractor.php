@@ -11,7 +11,7 @@ class pisol_ewcl_ajax_guest_data_extractor{
 
         check_ajax_referer( 'pisol-ewcl-guest-customer' );
 
-        if(!current_user_can( 'administrator' )) return;
+        if(!current_user_can( 'manage_options' )) return;
 
 	    //$_REQUEST = $form = (array) $form;
 
@@ -90,7 +90,7 @@ class pisol_ewcl_ajax_guest_data_extractor{
     }
 
     function download(){
-        if(!empty($_GET['pisol_download_file']) && current_user_can( 'administrator' )){
+        if(!empty($_GET['pisol_download_file']) && current_user_can( 'manage_options' )){
             $file_name = sanitize_file_name( $_GET['pisol_download_file'] );
             class_pisol_ewcl_csv_maker2::triggerDownload($file_name);
         }

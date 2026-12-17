@@ -56,7 +56,7 @@ class class_pisol_ewcl_csv_maker2{
     static function fileName($initial){
         $type = 'csv';
         $file_name_initial = $initial;
-        $file_name = $file_name_initial.'_'.time().".".$type;
+        $file_name = $file_name_initial.'_'.bin2hex(random_bytes(16)).".".$type;
         return $file_name;
     }
     /**

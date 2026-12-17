@@ -180,7 +180,6 @@ class class_fields{
         $fields = array(
             'ID'=> 'ID',
             'user_login'=>'user_login',
-            'user_pass'=>'user_pass',
             'user_nickname'=>'user_nickname',
             'user_email'=>'user_email',
             'user_url'=>'user_url',

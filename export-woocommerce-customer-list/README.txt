@@ -4,7 +4,7 @@ Donate link: http://piwebsolution.com
 Tags: Customer list, Export user, Export users, User export, usermeta, Export customer, users, customer csv, export guest, guest csv
 Requires at least: 3.0.1
 Tested up to: 7.2
-Stable tag: 2.2.19
+Stable tag: 2.2.20
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,7 +12,9 @@ Export WooCommerce customer list CSV, export WooCommerce guest customer list CSV
 
 == Description ==
 
-Export WooCommerce customer list or export users with one click.
+Export WooCommerce customer list CSV, export WooCommerce guest customer list CSV, export WordPress users CSV, Product Customer List for WooCommerce
+
+https://www.youtube.com/watch?v=NFpndgkNewE&rel=0 
 
 * Download <strong>complete customer</strong> list 
 * Download customer list by <strong>skipping rows</strong> from the top
@@ -134,6 +136,9 @@ Yes, the free version and PRO version both are HPOS compatible
 6. Sending customer list in email attachment automatically 
 
 == Changelog ==
+
+= 2.2.20 =
+* Intro video
 
 = 2.2.19 =
 * Tested with WP 7.2

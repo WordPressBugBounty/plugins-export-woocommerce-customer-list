@@ -86,7 +86,7 @@ class class_pisol_ewcl_csv_maker{
     private function fileName($type = 'csv'){
         $file_name_initial = $this->filename_initial;
         if(!isset($this->file_name)){
-            $this->file_name = $file_name_initial.'_'.time().".".$type;
+            $this->file_name = $file_name_initial.'_'.bin2hex(random_bytes(16)).".".$type;
         }
         return $this->file_name;
     }

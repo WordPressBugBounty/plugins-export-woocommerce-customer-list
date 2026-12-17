@@ -9,7 +9,7 @@ class pisol_ewcl_ajax_registered_data_extractor{
 
         check_ajax_referer( 'pisol-ewcl-registered-customer' );
         
-        if(!current_user_can( 'administrator' )) return;
+        if(!current_user_can( 'manage_options' )) return;
 
        
 	    //$_REQUEST = $form = (array) $form;
